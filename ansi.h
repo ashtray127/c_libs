@@ -74,7 +74,7 @@
     #define _RAND_CID (floor(rand()%232))
 
     void RAND_COLOR_FG() { printf("\x1B[38;5;%im", _RAND_CID); }
-    void RAND_COLOR_BG() {printf("\x1B[48;5;%im", _RAND_CID); }
+    void RAND_COLOR_BG() { kprintf("\x1B[48;5;%im", _RAND_CID); }
     void RAND_RGB_COLOR_FG() {printf("\x1B[38;2;%i;%i;%im", _RAND_RGB, _RAND_RGB, _RAND_RGB);}
     void RAND_RGB_COLOR_BG() {printf("\x1B[48;2;%i;%i;%im", _RAND_RGB, _RAND_RGB, _RAND_RGB);}
     
